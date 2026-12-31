@@ -6,6 +6,8 @@ Every review shared while testing Guitarra, with what was done about it. Newest 
 
 **On the iPhone:** nothing installed yet. The first install registers `com.kunalbatra.guitarra`, which must never change.
 
+**Built, not yet installed:** v1 from `effa235`: iOS run 52934104213 (build 1) `guitarra-v1-ios-release.ipa`; Android `guitarra-v1-android-release.apk` (arm64), both in the project session's `files\builds` folder. The x86_64 build runs on the emulator.
+
 ## 2026-12-31 · Round 0 (Phase 0: bootstrap)
 
 The user asked for "Guitarra - a guitar learning app to practice different strummings, chords, tuning guitar, lets you import music and prepare guitar learning sheets, guitar practice sessions", for Android and iOS, with the same free-Apple-ID limits as musica. They approved the plan: a public repo, permanent IDs `com.kunalbatra.guitarra` / scheme `guitarra`, beginners first, tools plus generated practice (no lesson course), the chord model downloaded once with consent, musica code copied (not shared), and musica interop in Phase 2.
